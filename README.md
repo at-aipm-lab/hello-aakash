@@ -9,3 +9,5 @@ python hello.py
 ```
 
 Run tests: `python -m pytest`
+
+Web page: open `index.html` in a browser, or visit https://at-aipm-lab.github.io/hello-aakash/
